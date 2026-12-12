@@ -25,10 +25,10 @@ Instale, abra pelo menu de jogos e comece a aventura. Seus personagens ficam gua
 ---
 ## ⬇️ Downloads
 
-- 🐧 *Linux (PC):* [FaulRuleBook_1.0.0_amd64.deb](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_1.0.0_amd64.deb)
-- 🍓 *Linux (ARM64 / Raspberry Pi):* [FaulRuleBook_1.0.0_arm64.deb](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_1.0.0_arm64.deb)
-- 🪟 *Windows (instalador):* [FaulRuleBook_1.0.0_Instalador.exe](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_Instalador_corrigido.zip)
-- 🎒 *Windows (portátil):* [FaulRuleBookPortable.exe](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBookPortable_corrigido.zip)
+- 🐧 *Linux (PC):* [FaulRuleBook_1.0.0_amd64.deb](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_1.0.0_amd64.zip)
+- 🍓 *Linux (ARM64 / Raspberry Pi):* [FaulRuleBook_1.0.0_arm64.deb](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_1.0.0_arm64.zip)
+- 🪟 *Windows (instalador):* [FaulRuleBook_1.0.0_Instalador.exe](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBook_1.0.0_Instalador.zip)
+- 🎒 *Windows (portátil):* [FaulRuleBookPortable.exe](https://github.com/angelomiguelmalaquias73-coder/FaulRuleBook/releases/download/v1.0.0/FaulRuleBookPortable.zip)
 -
 
 Feito com carinho para o meu amigo Anthony ❤️
